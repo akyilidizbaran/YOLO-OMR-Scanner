@@ -1,0 +1,111 @@
+{
+  "name": "auto_calibrated",
+  "description": "Auto-calibrated from reference points",
+  "questions": 156,
+  "choices": 5,
+  "choice_labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "detection_mode": "intensity",
+  "layout": "multi_column",
+  "columns": [
+    {
+      "name": "col1",
+      "questions_start": 1,
+      "questions_end": 52,
+      "grid": {
+        "top_left": [
+          898,
+          243
+        ],
+        "bubble_radius": 13,
+        "bubble_shape": "circle",
+        "spacing_x": 33,
+        "spacing_y": 0,
+        "mask_margin": 2
+      }
+    },
+    {
+      "name": "col2",
+      "questions_start": 53,
+      "questions_end": 104,
+      "grid": {
+        "top_left": [
+          1095,
+          243
+        ],
+        "bubble_radius": 13,
+        "bubble_shape": "circle",
+        "spacing_x": 33,
+        "spacing_y": 0,
+        "mask_margin": 2
+      }
+    },
+    {
+      "name": "col3",
+      "questions_start": 105,
+      "questions_end": 156,
+      "grid": {
+        "top_left": [
+          1292,
+          243
+        ],
+        "bubble_radius": 13,
+        "bubble_shape": "circle",
+        "spacing_x": 33,
+        "spacing_y": 0,
+        "mask_margin": 2
+      }
+    }
+  ],
+  "grid": {
+    "top_left": [
+      898,
+      243
+    ],
+    "bubble_radius": 13,
+    "bubble_shape": "circle",
+    "spacing_x": 33,
+    "spacing_y": 0,
+    "questions_per_column": 52,
+    "column_spacing": 197,
+    "mask_margin": 2
+  },
+  "thresholds": {
+    "blank": 0.33,
+    "filled": 0.36,
+    "tie_margin": 0.03,
+    "llm_trigger": 0.4,
+    "invert": false
+  },
+  "calibration_points": {
+    "col1_first_A": [
+      898,
+      243
+    ],
+    "col1_last_E": [
+      1029,
+      238
+    ],
+    "col2_first_A": [
+      1095,
+      235
+    ]
+  },
+  "warp_size": [
+    1700,
+    2400
+  ],
+  "original_size": [
+    1200,
+    1600
+  ],
+  "scale_factors": [
+    1.4166666666666667,
+    1.5
+  ]
+}

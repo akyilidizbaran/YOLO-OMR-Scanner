@@ -1,0 +1,99 @@
+{
+    "name": "turkish_156_3col",
+    "description": "Turkish OMR form - 156 questions in 3 columns (testplus.top style)",
+    "questions": 156,
+    "choices": 5,
+    "choice_labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+    ],
+    "warp_size": [
+        1700,
+        2400
+    ],
+    "detection_mode": "intensity",
+    "corner_markers": {
+        "expected_size_ratio": 0.015,
+        "min_area": 800,
+        "max_area": 10000
+    },
+    "layout": "multi_column",
+    "columns": [
+        {
+            "name": "col1",
+            "questions_start": 1,
+            "questions_end": 52,
+            "grid": {
+                "top_left": [
+                    757,
+                    116
+                ],
+                "bubble_radius": 9,
+                "bubble_shape": "circle",
+                "spacing_x": 23,
+                "spacing_y": 36,
+                "mask_margin": 2
+            }
+        },
+        {
+            "name": "col2",
+            "questions_start": 53,
+            "questions_end": 104,
+            "grid": {
+                "top_left": [
+                    990,
+                    116
+                ],
+                "bubble_radius": 9,
+                "bubble_shape": "circle",
+                "spacing_x": 23,
+                "spacing_y": 36,
+                "mask_margin": 2
+            }
+        },
+        {
+            "name": "col3",
+            "questions_start": 105,
+            "questions_end": 156,
+            "grid": {
+                "top_left": [
+                    1223,
+                    116
+                ],
+                "bubble_radius": 9,
+                "bubble_shape": "circle",
+                "spacing_x": 23,
+                "spacing_y": 36,
+                "mask_margin": 2
+            }
+        }
+    ],
+    "grid": {
+        "top_left": [
+            757,
+            116
+        ],
+        "bubble_radius": 9,
+        "bubble_shape": "circle",
+        "spacing_x": 23,
+        "spacing_y": 36,
+        "questions_per_column": 52,
+        "column_spacing": 233,
+        "mask_margin": 2
+    },
+    "thresholds": {
+        "blank": 0.33,
+        "filled": 0.36,
+        "tie_margin": 0.03,
+        "llm_trigger": 0.4,
+        "invert": false
+    },
+    "preprocessing": {
+        "blur_kernel": 3,
+        "adaptive_block_size": 15,
+        "adaptive_c": 3
+    }
+}

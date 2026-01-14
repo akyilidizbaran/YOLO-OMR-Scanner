@@ -1,0 +1,42 @@
+{
+    "name": "default_50x5",
+    "description": "Default template for 50 questions with 5 choices (A-E)",
+    "questions": 50,
+    "choices": 5,
+    "choice_labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+    ],
+    "warp_size": [
+        1700,
+        2200
+    ],
+    "corner_markers": {
+        "expected_size_ratio": 0.02,
+        "min_area": 500,
+        "max_area": 5000
+    },
+    "grid": {
+        "top_left": [
+            100,
+            300
+        ],
+        "bubble_radius": 15,
+        "bubble_shape": "circle",
+        "spacing_x": 40,
+        "spacing_y": 40,
+        "mask_margin": 2,
+        "questions_per_column": 25,
+        "column_spacing": 400
+    },
+    "thresholds": {
+        "blank": 0.15,
+        "filled": 0.45,
+        "tie_margin": 0.1,
+        "llm_trigger": 0.6,
+        "invert": false
+    }
+}

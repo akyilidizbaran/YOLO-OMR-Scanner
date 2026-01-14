@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific - Training data & outputs
+omr_local/yolo_data/
+omr_local/runs/
+omr_local/yolo_models/
+yolo_test_results/
+
+# Temporary/Debug files
+debug_*.py
+debug_*.txt
+test_*.py
+test_*.png
+test_*.jpg
+
+# Large model files (download separately)
+yolov8n.pt
+*.pt
+!omr_yolo_model/best.pt
+
+# Credentials
+kaggle.json
+
+# Temporary images
+*.png
+!omr_yolo_model/*.png
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

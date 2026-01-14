@@ -1,0 +1,1 @@
+# OMR Local - Core Module
